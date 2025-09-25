@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos - CCAA Centro de Cultura Anglo-Americana</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <a href="#" class="logo">
+                        <img src="img/logo.svg" alt="Logo CCAA">
+                        </img>
+                    </a>
+                </div>
+
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="courses.html" class="nav-link active">Cursos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contato</a>
+                    </li>
+                </ul>
+
+                <div class="nav-actions">
+                    <a href="login.html" class="btn btn-outline">Entrar</a>
+                    <a href="signup.html" class="btn btn-primary">Matricular-se</a>
+                </div>
+
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <h1 class="page-title">Todos os Cursos</h1>
+                <p class="page-description">Descubra nossos cursos de inglês e comece a aprender hoje</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Início</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Cursos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Filters -->
+    <section class="course-filters">
+        <div class="container">
+            <div class="filters-wrapper">
+                <div class="search-filter">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" class="search-input" placeholder="Buscar cursos...">
+                    </div>
+                </div>
+
+                <div class="category-filters">
+                    <button class="filter-btn active" data-filter="all">Todas as Idades</button>
+                    <button class="filter-btn" data-filter="kids">Kids (4-10 anos)</button>
+                    <button class="filter-btn" data-filter="teens">Teens (11-17 anos)</button>
+                    <button class="filter-btn" data-filter="adults">Adultos (18+ anos)</button>
+                    <button class="filter-btn" data-filter="business">Executivo</button>
+                    <button class="filter-btn" data-filter="toefl">TOEFL</button>
+                </div>
+
+                <div class="sort-filter">
+                    <select class="sort-select">
+                        <option value="popular">Mais Populares</option>
+                        <option value="newest">Mais Recentes</option>
+                        <option value="rating">Melhor Avaliados</option>
+                        <option value="price-low">Preço: Menor para Maior</option>
+                        <option value="price-high">Preço: Maior para Menor</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="courses-listing">
+        <div class="container">
+            <div class="courses-grid">
+                <!-- Course 1 -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                            alt="CCAA Kids">
+                        <div class="course-badge">Mais Popular</div>
+                        <div class="course-level">Iniciante</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Infantil</div>
+                        <h3 class="course-title">CCAA Kids - Curso de Inglês Infantil</h3>
+                        <p class="course-description">Curso de inglês para crianças de 4 a 10 anos com metodologia
+                            lúdica, jogos educativos e atividades interativas.</p>
+                        <div class="course-instructor">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1887&q=80"
+                                alt="Professora Maria" class="instructor-avatar">
+                            <span class="instructor-name">Profª Maria Fernanda</span>
+                        </div>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="rating-count">(2,458)</span>
+                            </div>
+                            <div class="course-duration">
+                                <i class="fas fa-clock"></i>
+                                <span>2x semana</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-current">R$ 280,00</span>
+                                <span class="price-original">/mês</span>
+                            </div>
+                            <a href="#" class="btn btn-primary btn-small">Matricular</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80"
+                            alt="CCAA Teens">
+                        <div class="course-badge">Novo</div>
+                        <div class="course-level">Intermediário</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Adolescentes</div>
+                        <h3 class="course-title">CCAA Teens - Curso de Inglês para Adolescentes</h3>
+                        <p class="course-description">Curso de inglês para adolescentes de 11 a 17 anos com foco em
+                            tecnologia, redes sociais e temas atuais.</p>
+                        <div class="course-instructor">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                                alt="Carlos Pereira" class="instructor-avatar">
+                            <span class="instructor-name">Prof. Carlos Pereira</span>
+                        </div>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                                <span class="rating-count">(1,892)</span>
+                            </div>
+                            <div class="course-duration">
+                                <i class="fas fa-clock"></i>
+                                <span>2x semana</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-current">R$ 320,00</span>
+                                <span class="price-original">/mês</span>
+                            </div>
+                            <a href="#" class="btn btn-primary btn-small">Matricular</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                            alt="CCAA Adultos">
+                        <div class="course-badge">Destaque</div>
+                        <div class="course-level">Iniciante</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Adultos</div>
+                        <h3 class="course-title">CCAA Adultos - Inglês para Adultos</h3>
+                        <p class="course-description">Curso de inglês para adultos com foco profissional, viagens e
+                            comunicação internacional.</p>
+                        <div class="course-instructor">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                                alt="Ana Silva" class="instructor-avatar">
+                            <span class="instructor-name">Profª Ana Silva</span>
+                        </div>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="rating-count">(3,247)</span>
+                            </div>
+                            <div class="course-duration">
+                                <i class="fas fa-clock"></i>
+                                <span>3x semana</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-current">R$ 380,00</span>
+                                <span class="price-original">/mês</span>
+                            </div>
+                            <a href="#" class="btn btn-primary btn-small">Matricular</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1626&q=80"
+                            alt="Curso Executivo">
+                        <div class="course-level">Intermediário</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Executivo</div>
+                        <h3 class="course-title">CCAA Executivo - Business English</h3>
+                        <p class="course-description">Curso de inglês para executivos com foco em negócios,
+                            apresentações e comunicação corporativa.</p>
+                        <div class="course-instructor">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                                alt="Roberto Ferreira" class="instructor-avatar">
+                            <span class="instructor-name">Prof. Roberto Ferreira</span>
+                        </div>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                                <span class="rating-count">(1,654)</span>
+                            </div>
+                            <div class="course-duration">
+                                <i class="fas fa-clock"></i>
+                                <span>2x semana</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-current">R$ 450,00</span>
+                                <span class="price-original">/mês</span>
+                            </div>
+                            <a href="#" class="btn btn-primary btn-small">Matricular</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 5 -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                            alt="Curso de Conversação">
+                        <div class="course-level">Avançado</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Conversação</div>
+                        <h3 class="course-title">Club de Conversação CCAA</h3>
+                        <p class="course-description">Prática intensiva de conversação em inglês para aperfeçoar a
+                            fluência e confiança na comunicação oral.</p>
+                        <div class="course-instructor">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1887&q=80"
+                                alt="John Brown" class="instructor-avatar">
+                            <span class="instructor-name">Prof. John Brown</span>
+                        </div>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="rating-count">(987)</span>
+                            </div>
+                            <div class="course-duration">
+                                <i class="fas fa-clock"></i>
+                                <span>1x semana</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-current">R$ 180,00</span>
+                                <span class="price-original">/mês</span>
+                            </div>
+                            <a href="#" class="btn btn-primary btn-small">Matricular</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 6 -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                            alt="Preparatório TOEFL">
+                        <div class="course-badge">Popular</div>
+                        <div class="course-level">Avançado</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Preparatório</div>
+                        <h3 class="course-title">Preparatório TOEFL CCAA</h3>
+                        <p class="course-description">Preparação completa para o exame TOEFL com simulações, estratégias
+                            e técnicas de prova.</p>
+                        <div class="course-instructor">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1888&q=80"
+                                alt="Laura Castro" class="instructor-avatar">
+                            <span class="instructor-name">Profª Laura Castro</span>
+                        </div>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="rating-count">(2,156)</span>
+                            </div>
+                            <div class="course-duration">
+                                <i class="fas fa-clock"></i>
+                                <span>3x semana</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-current">R$ 520,00</span>
+                                <span class="price-original">/mês</span>
+                            </div>
+                            <a href="#" class="btn btn-primary btn-small">Matricular</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <a href="#" class="pagination-btn" disabled>
+                    <i class="fas fa-chevron-left"></i>
+                    Anterior
+                </a>
+                <div class="pagination-numbers">
+                    <a href="#" class="pagination-number active">1</a>
+                    <a href="#" class="pagination-number">2</a>
+                    <a href="#" class="pagination-number">3</a>
+                    <span class="pagination-dots">...</span>
+                    <a href="#" class="pagination-number">10</a>
+                </div>
+                <a href="#" class="pagination-btn">
+                    Próximo
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <a href="index.html" class="logo">
+                            <i class="fas fa-language"></i>
+                            <span>CCAA</span>
+                        </a>
+                        <p class="footer-description">
+                            Há mais de 60 anos formando pessoas fluentes em inglês. O CCAA é referência em ensino de
+                            idiomas no Brasil.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Links Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="courses.html">Cursos</a></li>
+                        <li><a href="about.html">Sobre Nós</a></li>
+                        <li><a href="contact.html">Contato</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Cursos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">CCAA Kids</a></li>
+                        <li><a href="#">CCAA Teens</a></li>
+                        <li><a href="#">CCAA Adultos</a></li>
+                        <li><a href="#">Curso Executivo</a></li>
+                        <li><a href="#">Preparatório TOEFL</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Suporte</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Central de Ajuda</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Política de Reembolso</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Contato</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Rua das Línguas, 123 - São Paulo, SP</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>(11) 3000-CCAA</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>contato@ccaa.com.br</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 CCAA. Todos os direitos reservados.</p>
+                </div>
+                <div class="footer-payment">
+                    <span>Aceitamos:</span>
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-pix"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
